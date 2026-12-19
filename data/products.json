@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T17:09:42.711079",
+  "last_updated": "2026-12-19T16:18:24.332324",
   "products": [
     {
       "site": "Amazon",
@@ -8,13 +8,13 @@
     },
     {
       "site": "Amazon",
-      "title": "ASUS Vivobook 15 (2026),Intel Core 3 100U,(i3-14th Gen),Intel iGPU,8GB RAM,512GB SSD,FHD,15.6\"(39.6 cm),Windows 11,M365 Basic(1Y),Office 2024,Cool Silver,1.7 Kg,X1504VAP-IN005WS,Thin & Light Laptop",
-      "price": 48990
+      "title": "HP 15 (2026), AMD Ryzen 3 Quad Core 7335U - (8 GB DDR5/512 GB SSD/AMD Radeon 660M Graphics/Windows 11 Pro) Thin and Light Business Laptop/15.6\" FHD/Fingerprint/Silver/Copilot Key/1.5 Kg/MSO 2024",
+      "price": 42490
     },
     {
       "site": "Amazon",
-      "title": "HP 15 (2026), AMD Ryzen 3 Quad Core 7335U - (8 GB DDR5/512 GB SSD/AMD Radeon 660M Graphics/Windows 11 Pro) Thin and Light Business Laptop/15.6\" FHD/Fingerprint/Silver/Copilot Key/1.5 Kg/MSO 2024",
-      "price": 42490
+      "title": "ASUS Vivobook 15 (2026),Intel Core 3 100U,(i3-14th Gen),Intel iGPU,8GB RAM,512GB SSD,FHD,15.6\"(39.6 cm),Windows 11,M365 Basic(1Y),Office 2024,Cool Silver,1.7 Kg,X1504VAP-IN005WS,Thin & Light Laptop",
+      "price": 48990
     },
     {
       "site": "Amazon",
@@ -23,17 +23,12 @@
     },
     {
       "site": "Amazon",
-      "title": "HP 16 (2026), AMD Athlon Dual Core Silver 10 - (8 GB DDR5/512 GB SSD/AMD Radeon 610M Graphics/Windows 11 Pro) Thin and Light Business Laptop/16.0\" WUXGA Display/Silver/Copilot Key/1.5 Kg/MSO 2024",
-      "price": 39830
+      "title": "HP 15 (2026), AMD Ryzen 3 Quad Core 7335U - (8 GB DDR5/512 GB SSD/AMD Radeon 660M Graphics/Windows 11 Pro) Thin and Light Business Laptop/15.6\" HD Display/Silver/Copilot Key/1.5 Kg/MSO 2024",
+      "price": 43750
     },
     {
       "site": "Amazon",
-      "title": "HP 15, Intel Core 3, 8GB RAM, 512GB SSD, FHD, Anti-Glare, 15.6''/39.6cm, Win11, M365 Basic(1yr), Office24, Silver,1.59kg, FHD Camera w/Shutter, Backlit Laptop",
-      "price": 67990
-    },
-    {
-      "site": "Amazon",
-      "title": "Primebook WiFi (2026) | 4GB RAM, 64GB Storage (Expandable Upto 512GB) | 11.6-Inch HD IPS Display | MediaTek MT8183 Processor | PrimeOS (Android) | Thin and Light Laptop (1.0 Kg, Type-C Charging)",
+      "title": "Primebook WiFi | 4GB RAM, 64GB Storage (Expandable Upto 512GB) | 11.6-Inch HD IPS Display | MediaTek MT8183 Processor | PrimeOS (Android) | Thin and Light Laptop (1.0 Kg, Type-C Charging)",
       "price": 14990
     },
     {
@@ -43,8 +38,13 @@
     },
     {
       "site": "Amazon",
-      "title": "HP 15 (2026), AMD Ryzen 3 Quad Core 7335U - (8 GB DDR5/512 GB SSD/AMD Radeon 660M Graphics/Windows 11 Pro) Thin and Light Business Laptop/15.6\" HD Display/Silver/Copilot Key/1.5 Kg/MSO 2024",
-      "price": 44130
+      "title": "Lenovo V14 Laptop, Intel Core i5-13420H 13th Gen Processor, 8GB RAM, 512GB SSD, 14-Inch FHD Display, Windows 11 Pro, MS Office 2024, Business Laptop",
+      "price": 59490
+    },
+    {
+      "site": "Amazon",
+      "title": "HP Professional 15 (2026), Intel Core i3 13th Gen 1315U - (16 GB/512 GB SSD/Intel UHD Graphics/Windows 11 Pro) Thin and Light Business Laptop/15.6\" HD Display/Turbo Silver/1.5 kg/MS Office 2024",
+      "price": 57250
     },
     {
       "site": "Amazon",
@@ -53,8 +53,18 @@
     },
     {
       "site": "Amazon",
-      "title": "HP Professional 15 (2026), Intel Core i3 13th Gen 1315U - (16 GB/512 GB SSD/Intel UHD Graphics/Windows 11 Pro) Thin and Light Business Laptop/15.6\" HD Display/Turbo Silver/1.5 kg/MS Office 2024",
-      "price": 57300
+      "title": "Acer Aspire 3 Laptop A325-45 | 15.6\" (39.62 cm) HD Display | Intel Celeron N4500 | 8GB LPDDR4 RAM | 256GB SSD | Windows 11 Home | Intel UHD Graphics | Pure Silver | 1.7 Kg",
+      "price": 33850
+    },
+    {
+      "site": "Amazon",
+      "title": "HP 15, (i3 14th Gen) Intel Core 3 100U (8GB DDR5, 512GB SSD), Win11, M365* Office24, Micro-Edge, Anti-Glare,15.6''/39.6cm,Silver, 1.59kg,FHD Camera with Privact Shutter, Dual Speakers Laptop-fd0883TU",
+      "price": 51800
+    },
+    {
+      "site": "Amazon",
+      "title": "Acer One 14 Z14-55M Premium Slim Laptop AMD Ryzen 3 7320U Processor, 8GB DDR5 RAM, 256GB SSD, 14-Inch HD Display (35.56 cm), Windows 11 Home, MS Office 2024, Elegant Silver Design, 3 Year Warranty,",
+      "price": 39480
     },
     {
       "site": "Amazon",
@@ -63,18 +73,8 @@
     },
     {
       "site": "Amazon",
-      "title": "Acer Aspire 3 Laptop A325-45 | 15.6\" (39.62 cm) HD Display | Intel Celeron N4500 | 8GB LPDDR4 RAM | 256GB SSD | Windows 11 Home | Intel UHD Graphics | Pure Silver | 1.7 Kg",
-      "price": 33880
-    },
-    {
-      "site": "Amazon",
-      "title": "ASUS Vivobook 15 (2026),Intel Core 5 120U,(i5-14th Gen),Fingerprint Sensor,8GB RAM,512GB SSD,FHD,15.6\"(39.6 cm),Win 11,M365 Basic(1Y),Office 24,Cool Silver,1.7 Kg,X1504VAP-IN011WS,Thin & Light Laptop",
-      "price": 59990
-    },
-    {
-      "site": "Amazon",
-      "title": "Apple 2026 MacBook Neo 13\" Laptop with A18 Pro chip: Built for AI and Apple Intelligence, Liquid Retina Display, 8GB Unified Memory, 512GB SSD Storage, 1080p FaceTime HD Camera, Touch ID; Citrus",
-      "price": 80990
+      "title": "Acer Aspire 3 Laptop A325-42 | 15.6\" (39.6 cm) FHD IPS Display | AMD Ryzen 3 5400U | 8GB DDR4 RAM | 256GB NVMe SSD | Windows 11 Home | AMD Radeon Graphics | Wi-Fi 6 | Steel Gray | 1.78 Kg",
+      "price": 38950
     },
     {
       "site": "Amazon",
@@ -83,13 +83,8 @@
     },
     {
       "site": "Amazon",
-      "title": "Dell 15 (Previously Inspiron) Laptop, 14th Gen Intel Core i3/Core 3 100U Processor, 16GB DDR4, 512 SSD, 15.6\" FHD 120Hz 250 nit Display, Windows 11 Home, Microsoft Office Home 2024, Black, 1.63Kg",
-      "price": 67490
-    },
-    {
-      "site": "Amazon",
-      "title": "TABLE MAGIC – Multipurpose Height Adjustable Laptop Table Mat Finish, Lap Desk Work from Home & Study Desk Picnic Outdoor Tv Tray (Black, Large, TM Regular)",
-      "price": 1455
+      "title": "V-CUBE DESIGNS Premium Vegan Leather Desk Mat 90X45cm 2.4mm Thick&Padded|Laptop Mat/Extended Mouse Pad/Stitched, Reversible, Sturdy Deskspread with High Tear/Peel Strength|Anti-Slip,Splash-Proof|Blue",
+      "price": 799
     }
   ]
 }
